@@ -1,0 +1,105 @@
+:root{
+    --mainbg-color:#16211c;
+    --cardbg-color:#5f6661;
+    --primary-color:#14ca88;
+}
+body{
+    background-color: var(--mainbg-color);
+}
+.bg-color{
+    background-color: var(--mainbg-color);
+}
+.bg-card{
+    background-color: var(--cardbg-color) !important;
+}
+.bg-main-color{
+    background-color: var(--primary-color);
+}
+.text-main-color{
+    color: var(--primary-color);
+}
+/*start links of Navbar*/
+.nav-link{
+    color: white;
+    font-size: 20px;
+}
+.nav-link:hover{
+    color:var(--primary-color);
+}
+.nav-link:focus{
+    color: var(--primary-color);
+}
+.nav-link:active{
+    color:var(--primary-color);
+}
+@media (max-width: 991.98px) {
+  .offcanvas-body {
+    background-color: #16211c !important;
+  }
+  .offcanvas-header{
+    background-color: #16211c !important;
+  }
+}
+@media (max-width: 991.98px) {
+  .main-title{
+    font-size: 22px !important;
+  }
+}
+/* remove arrow of slider*/
+.slick-prev,
+.slick-next {
+  display: none !important;
+}
+/* enimation Hand */
+.hand {
+  display: inline-block;
+  transform-origin: bottom right; /* أو غيّريها حسب مكان اليد */
+  animation: wave 1.5s ease-in-out infinite;
+}
+
+@keyframes wave {
+  0% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(15deg);
+  }
+  40% {
+    transform: rotate(-10deg);
+  }
+  60% {
+    transform: rotate(15deg);
+  }
+  80% {
+    transform: rotate(-10deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+/* button to submit*/
+.btn-sub{
+  color: white;
+  background-color: var(--primary-color);
+}
+.btn-sub.btn-sub:hover{
+  color: white;
+  background-color:#0d9462;
+}
+/* Hover on images*/
+.bg-color-img{
+  position: absolute;
+  top: 0px;
+  bottom: 0px;
+  left: 0px;
+  right: 0px;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+opacity: 0;
+transition: 0.5s;
+}
+.bg-color-img:hover{
+  opacity: 1;
+}
